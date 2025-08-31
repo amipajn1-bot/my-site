@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Чат с подругой</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="title">Чат с подругой</div>
+    <div class="dots" onclick="openMenu()">⋮</div>
+    <div id="menu" class="menu hidden">
+      <div class="menu-item" onclick="showAbout()">❖ Для чего сайт</div>
+      <div class="menu-item" onclick="showFeedback()">✉ Оставить отзыв</div>
+      <div class="menu-item" onclick="openSettings()">⚙ Настройки</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div id="messages" class="messages"></div>
+
+    <div class="input-row">
+      <input id="input" placeholder="Напиши сообщение..." autocomplete="off">
+      <button id="send">Отправить</button>
+    </div>
+
+    <div class="bottom-row">
+      <button onclick="playMusic()" class="btn">🎧 Хочу тишины</button>
+      <button onclick="openCorner()" class="btn">💠 Личный уголок</button>
+    </div>
+  </div>
+
+  <audio id="player" src="/static/music.mp3"></audio>
+
+  <script src="/static/chat.js"></script>
+</body>
+</html>
+

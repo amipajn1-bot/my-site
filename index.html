@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой сайт</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            text-align: center;
+            padding: 40px;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        input, textarea, button {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #45a049;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e7ffe7;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Добро пожаловать на сайт!</h2>
+        <form method="post">
+            <input type="text" name="name" placeholder="Введите ваше имя" required><br>
+            <textarea name="review" placeholder="Ваш отзыв..." required></textarea><br>
+            <button type="submit">Отправить</button>
+        </form>
+
+        {% if name and review %}
+        <div class="result">
+            <p><b>Спасибо, {{ name }}!</b></p>
+            <p>Ваш отзыв: "{{ review }}" сохранён 💌</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
+
